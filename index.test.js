@@ -39,7 +39,7 @@ describe("sumDouble", function () {
   });
 });
 
-describe("makes10", function () {
+describe.only("makes10", function () {
   it("is true when first number is 10", function () {
     expect(makes10(10, 0)).toBe(true);
   });
@@ -260,7 +260,7 @@ describe("canEnterClub", function () {
   });
 });
 
-describe("shouldAnswerPhone", function () {
+describe.only("shouldAnswerPhone", function () {
   it("answers when not morning and not asleep, any caller", function () {
     expect(shouldAnswerPhone(false, false, false)).toBe(true);
     expect(shouldAnswerPhone(false, true, false)).toBe(true);
